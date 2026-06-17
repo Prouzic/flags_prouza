@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The whole world.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <header class="header-container">
+        <h1 class="main-title">The whole world.</h1>
+
+        <div class="search-box">
+            <i class="fa fa-search search-icon"></i>
+            <input type="text" id="searchbar" placeholder="Search for a country ...">
+        </div>
+    </header>
+
+    <main id="countries" class="countries-list-container">
+    </main>
+
+    <footer class="pagination-container">
+
+        <div class="pagination-links" id="pagination">
+            <span class="page-arrow disabled">&larr; Previous</span>
+            <span class="separator">|</span>
+            <a href="#" class="page-link active">1</a>
+            <a href="#" class="page-link">2</a>
+            <a href="#" class="page-link">3</a>
+            <span class="dots">...</span>
+            <span class="separator">|</span>
+            <a href="#" class="page-link">Next &rarr;</a>
+        </div>
+
+        <div class="results-counter">
+            Showing <span id="current-range" class="font-bold">1-8</span> of <span id="total-countries" class="font-bold">241</span> countries
+        </div>
+
+    </footer>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
